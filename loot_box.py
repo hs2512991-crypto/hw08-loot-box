@@ -3,7 +3,7 @@ import random
 
 def open_box():
     gold = random.randint(20, 100)
-    items = ["Potion", "Scroll", "Gem"]
+    items = ["Potion", "Scroll", "Gem", "Shield"]
     item = random.choice(items)
     return (gold, item)
 
